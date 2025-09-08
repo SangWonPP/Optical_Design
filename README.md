@@ -1,2 +1,2 @@
-# Optical_Design
+# Optical Design
 For Optics
